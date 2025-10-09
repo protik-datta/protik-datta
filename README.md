@@ -4,19 +4,10 @@
 
 <h4 align = "center">I'm a beginner web developer currently diving into the world of full-stack development with the *MERN Stack*</h4>
 
-<!--
-**protik-datta/protik-datta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align = "center">🌱 I’m currently learning MERN Stack Development</p>
+<p align = "center">💬 Ask me about My favorite learning resources</p>
+<p align = "center">📫 How to reach me: IG - <b>prot1k</b></p>
+<p align = "center">⚡ Fun fact: I love football, but when it’s game time, I play cricket better — multitasking skills, right?</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning MERN Stack Development
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about My favorite learning resources
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: Once, I googled how to center a div for 2 hours.
--->
 
 
