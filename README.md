@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" width="800"/>
+</p>
 
 <!--
 **protik-datta/protik-datta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
